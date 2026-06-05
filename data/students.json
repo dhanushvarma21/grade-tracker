@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "last_saved": "2026-06-05T21:00:00",
+    "total_students": 5
+  },
+  "students": [
+    {
+      "student_id": "STU001",
+      "name": "Dhanush Varma K",
+      "roll_number": "21IT1045",
+      "branch": "IT",
+      "semester": 5,
+      "subjects": [
+        { "name": "Data Structures", "credits": 4, "grade": "A" },
+        { "name": "Database Management Systems", "credits": 4, "grade": "B+" },
+        { "name": "Computer Networks", "credits": 3, "grade": "A" },
+        { "name": "Operating Systems", "credits": 4, "grade": "B+" },
+        { "name": "Web Technologies", "credits": 3, "grade": "A+" },
+        { "name": "Discrete Mathematics", "credits": 3, "grade": "B" }
+      ]
+    },
+    {
+      "student_id": "STU002",
+      "name": "Priya Sharma",
+      "roll_number": "21CS1032",
+      "branch": "CSE",
+      "semester": 5,
+      "subjects": [
+        { "name": "Data Structures", "credits": 4, "grade": "O" },
+        { "name": "Database Management Systems", "credits": 4, "grade": "A+" },
+        { "name": "Computer Networks", "credits": 3, "grade": "A+" },
+        { "name": "Operating Systems", "credits": 4, "grade": "A" },
+        { "name": "Software Engineering", "credits": 3, "grade": "A+" },
+        { "name": "Theory of Computation", "credits": 3, "grade": "A" }
+      ]
+    },
+    {
+      "student_id": "STU003",
+      "name": "Rahul Reddy",
+      "roll_number": "21EC1018",
+      "branch": "ECE",
+      "semester": 5,
+      "subjects": [
+        { "name": "Signals and Systems", "credits": 4, "grade": "B+" },
+        { "name": "Digital Electronics", "credits": 4, "grade": "B" },
+        { "name": "Electromagnetic Theory", "credits": 3, "grade": "B+" },
+        { "name": "Control Systems", "credits": 4, "grade": "A" },
+        { "name": "Analog Circuits", "credits": 3, "grade": "B" },
+        { "name": "Microprocessors", "credits": 3, "grade": "B" }
+      ]
+    },
+    {
+      "student_id": "STU004",
+      "name": "Anjali Patel",
+      "roll_number": "21IT1007",
+      "branch": "IT",
+      "semester": 5,
+      "subjects": [
+        { "name": "Data Structures", "credits": 4, "grade": "O" },
+        { "name": "Database Management Systems", "credits": 4, "grade": "O" },
+        { "name": "Computer Networks", "credits": 3, "grade": "A+" },
+        { "name": "Operating Systems", "credits": 4, "grade": "A+" },
+        { "name": "Web Technologies", "credits": 3, "grade": "A+" },
+        { "name": "Discrete Mathematics", "credits": 3, "grade": "A" }
+      ]
+    },
+    {
+      "student_id": "STU005",
+      "name": "Vikram Singh",
+      "roll_number": "21CS1051",
+      "branch": "CSE",
+      "semester": 5,
+      "subjects": [
+        { "name": "Data Structures", "credits": 4, "grade": "C" },
+        { "name": "Database Management Systems", "credits": 4, "grade": "B" },
+        { "name": "Computer Networks", "credits": 3, "grade": "D" },
+        { "name": "Operating Systems", "credits": 4, "grade": "C" },
+        { "name": "Software Engineering", "credits": 3, "grade": "A" },
+        { "name": "Theory of Computation", "credits": 3, "grade": "D" }
+      ]
+    }
+  ]
+}
